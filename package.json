@@ -1,0 +1,19 @@
+{
+  "name": "businesscentrl",
+  "version": "1.0.0",
+  "description": "A data system tool to maintain and monitor sales(trends over periods of time), products(most purchased products in a month, top purchased products, etc) and employees(records every activity done by every employee)",
+  "main": "index.js",
+  "scripts": {
+    "test": "-"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlegang-dotcom/BusinessCentrl.git"
+  },
+  "author": "Atlegang Phoenix Mbatha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/atlegang-dotcom/BusinessCentrl/issues"
+  },
+  "homepage": "https://github.com/atlegang-dotcom/BusinessCentrl#readme"
+}
