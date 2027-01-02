@@ -7,7 +7,7 @@ const {SFTP} = require('../../components/fileHandler.js');
 // Login
 auth.post('/auth/login', async (req, res) => {
   try {
-    const user = await sqlp.query("select * from users where username = ?", req["body"]["username"]);
+    const user = await aSqlp.query("select * from users where username = ?", req["body"]["username"]);
     if (user.length === 0) {
       res.json({result: "err", message: "No such user found in database."});
     } else {
@@ -42,7 +42,7 @@ auth.post("/auth/logout", async (req, res) => {
 //middleware
 const middle = async (req, res, next) => {
   try {
-    let user = await sqlp.query("select * from users where username = ?", req.session.user.username);
+    let user = await aSqlp.query("select * from users where username = ?", req.session.user.username);
     req.customData = user[0];
     next();
   } catch (err) {

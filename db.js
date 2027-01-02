@@ -1,4 +1,5 @@
 const {aSqlp} = require('./server.js');
+const {sendTo} = require('./components/mailer.js');
 const mail = require('nodemailer');
 
 const tables = [
@@ -33,8 +34,7 @@ const initTables = async () => {
 
     try {
       await sqlp.query("insert into users set ?", user_body);
-
-      //mail transporter
+      await sendTo(process.env.USER, process.env.ADMIN_EMAIL, `Welcome aboard - Admin Details`, ``);
 
       console.log({result: "success", message: "Admin created successfully"});
 
